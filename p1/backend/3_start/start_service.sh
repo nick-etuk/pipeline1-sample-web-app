@@ -71,6 +71,9 @@ start_service() {
             make run-localbdd
             ;;
         http_server)
+            info 'Please use start_http_server.sh instead of start_service.sh http_server'
+            switch_back
+            return
             # switch_to "$REPO_DIR/nhsapp/web/lint"
             # npm install
             # This always installs 200 plus packages.

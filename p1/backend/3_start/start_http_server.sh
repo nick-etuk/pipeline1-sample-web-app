@@ -42,7 +42,10 @@ start_http_server() {
         warn "Killing stale nginx container on port 8089: $stale_nginx_container"
         docker kill "$stale_nginx_container"
     fi
-    npm run docker-dev
+    # npm run docker-dev
+    npm run build-docker-env      # or build-env
+    npm run build-bundle
+    npm run serve -- --public localhost
 }
 
 check_hosts_file
