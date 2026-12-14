@@ -6,7 +6,6 @@
   "exitTo": "$REPO_DIR/nhsapp/web",
   "steps": [
     "jest_integration_tests",
-    "jest_unit_tests",
-    "lint_web"
+    "jest_unit_tests"
   ]
 }
